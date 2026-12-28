@@ -1,7 +1,7 @@
 # ESTILO VISUAL — MELISSA HERNÁNDEZ REYES
 
 **Proyecto:** marca personal y colaboración editorial/promocional  
-**Estado:** dirección de arte inicial basada en el expediente más reciente; la titular conserva aprobación sobre su identidad y cada uso de imagen. El archivo rector histórico escribe «Melissa»; el usuario ha escrito «Melisa». Confirmar la grafía oficial con la titular antes de cerrar textos públicos.  
+**Estado:** dirección de arte inicial basada en el expediente más reciente. La titular conserva el derecho de aprobar cada uso de su identidad e imagen. La grafía oficial confirmada para este proyecto es «Melissa Hernández Reyes».  
 **Repositorio:** `I1437731100/melisa-hernandez-reyes`  
 **Perfil de referencia:** [@_mel.hr_](https://www.instagram.com/_mel.hr_/)
 
