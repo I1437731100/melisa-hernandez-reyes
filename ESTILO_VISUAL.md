@@ -46,7 +46,7 @@ Natural, seguro, elegante, positivo y humano. Integrar las facetas de modelo, fi
 Para publicaciones relacionadas con su marca personal, sus fotografías, actividades o colaboraciones en las que participe, el expediente histórico establece la mención `@mel.hr` y la etiqueta nativa cuando el canal lo permita. Verificar que el perfil sea el correcto y que la publicación esté autorizada. No etiquetarla en contenido ajeno o sin relación con ella.
 
 ## Colaboraciones y uso promocional
-El usuario confirma que Melisa es mayor de 18 años y que existe consentimiento para la colaboración, edición fotográfica y uso promocional en el marco acordado. Esto no debe interpretarse como autorización ilimitada para todas las marcas, canales, campañas, duración, publicidad pagada o reutilización futura. Antes de publicar una pieza, verificar que el uso específico esté comprendido en el consentimiento aplicable. No asumir exclusividad, contrato laboral ni representación oficial de una marca.
+El usuario confirma que Melissa es mayor de 18 años y que existe consentimiento para la colaboración, edición fotográfica y uso promocional en el marco acordado. Esto no debe interpretarse como autorización ilimitada para todas las marcas, canales, campañas, duración, publicidad pagada o reutilización futura. Antes de publicar una pieza, verificar que el uso específico esté comprendido en el consentimiento aplicable. No asumir exclusividad, contrato laboral ni representación oficial de una marca.
 
 ## Restricciones para Gemini
 - Usar la fotografía de referencia como base de edición, no recrear a la persona.
