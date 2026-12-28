@@ -52,3 +52,23 @@
 6. Publicar únicamente en canal y periodo autorizados.
 7. Registrar enlaces y evidencias.
 
+
+
+## Actualización integral de colaboración — 28-12-2026
+
+- La referencia consolidada de identidad, colaboración, web, derechos de imagen, canales, tono editorial y aprobaciones es el [Expediente integral de colaboración](https://github.com/I1437731100/PortelaDigitalSolutions/blob/main/core/marketing/COLABORACION-MELISSA-HERNANDEZ-REYES.md).
+- **Web registrada:** [https://melissa-hernandez-reyes.isnielbh88.workers.dev/](https://melissa-hernandez-reyes.isnielbh88.workers.dev/). El historial conserva la dirección anterior `melisa-hernandez-reyes.isnielbh88.workers.dev`; no se declara aquí que ambas hayan sido probadas externamente en la fecha de este corte.
+- El árbol de GitHub fue comprobado: 4 archivos JPEG en `fotos/` y 6 en `fotos-editadas/`. El conteo no certifica autorización de publicación ni revisión visual individual.
+- La API de GitHub confirma que el repositorio figura como **público**. No se modificó la privacidad. No subir nuevos originales ni datos personales hasta decidir con Melissa si debe hacerse privado.
+- El usuario confirma mayoría de edad y consentimiento para la colaboración y el uso promocional dentro del marco acordado. Se mantiene autorización específica por pieza, marca, canal, duración, edición y uso orgánico/pagado.
+- La colaboración se documenta como voluntaria, recíproca y sin pagos ni relación laboral, salvo acuerdo expreso posterior; sin exclusividad ni obligación de participar en todas las campañas.
+- Instagram de referencia: [@_mel.hr_](https://www.instagram.com/_mel.hr/). Facebook, contacto público y funcionamiento real de enlaces requieren confirmación directa antes de usarlos.
+- No hay autorización general para publicar, programar, conectar cuentas personales a Metricool/Windsor ni reutilizar imágenes entre marcas.
+- La guía Dark Violet Luxury se mantiene como dirección principal de diseño, pendiente de validación visual de Melissa.
+
+### Pendientes prioritarios
+1. Revisar visualmente las 10 imágenes y emparejar cada versión editada con su original.
+2. Acordar la privacidad del repositorio antes de añadir fotografías o documentos.
+3. Obtener de Melissa la validación de biografía, credenciales publicables, paleta, selección de imágenes, canales y contactos.
+4. Probar la web y los enlaces en móvil y escritorio; no confundir despliegue técnico histórico con validación externa actual.
+5. Registrar por separado la autorización y aprobación de cada campaña y publicación.
