@@ -1,13 +1,12 @@
-# Fotos editadas
+# Fotografías editadas — Melissa Hernández Reyes
 
-Esta carpeta está destinada exclusivamente a las copias editadas y optimizadas de las fotografías autorizadas para la marca personal de Melisa Hernández Reyes.
+Esta carpeta contiene versiones derivadas de fotografías del proyecto de marca personal de Melissa Hernández Reyes. El árbol de GitHub consultado el 28-12-2026 contiene seis archivos JPEG en esta carpeta.
 
-## Criterios de organización
-
+## Criterios de edición y organización
 - Conservar los archivos originales sin modificaciones en `fotos/`.
-- Guardar aquí únicamente versiones derivadas, nunca sobrescribir los originales.
-- Usar nombres descriptivos y mantener una correspondencia clara con cada archivo original.
-- Registrar en cada entrega los cambios realizados y el uso previsto (web, portfolio o redes).
-- No alterar rasgos, identidad ni proporciones corporales. Cualquier transformación de ese tipo requiere autorización específica.
-
-Todavía no se han añadido fotografías editadas a esta carpeta.
+- Mantener nombres descriptivos y correspondencia clara entre cada versión y su original.
+- Registrar cambios realizados y uso previsto (web, portafolio o redes).
+- Limitar el retoque a correcciones técnicas discretas, salvo autorización específica distinta.
+- No alterar rostro, rasgos, identidad ni proporciones corporales.
+- La existencia de una versión editada no equivale a aprobación de Melissa ni autoriza su publicación.
+- Antes de utilizarla, comprobar propósito, marca, canal, duración, edición permitida y uso orgánico o pagado.
