@@ -10,7 +10,7 @@
 - El expediente registra una web personal desplegada en Cloudflare Workers; la promoción pública de esa página no estaba autorizada en el último registro histórico consultado.
 - Perfil social de referencia indicado: [@_mel.hr_](https://www.instagram.com/_mel.hr_/).
 - El usuario confirma que Melissa es mayor de 18 años y que existe consentimiento para la colaboración, edición fotográfica y uso promocional dentro del marco acordado.
-- Melisa puede figurar como imagen de campañas concretas, pero no se presume autorización ilimitada, exclusividad ni representación de todas las marcas.
+- Melissa puede figurar como imagen de campañas concretas, pero no se presume autorización ilimitada, exclusividad ni representación de todas las marcas.
 - Preservar su identidad y rasgos reales; no generar ni reconstruir su rostro.
 - Cada pieza debe respetar el alcance del consentimiento aplicable y permitir revisión/rechazo por la titular.
 - Para publicaciones relacionadas con su marca personal, fotografías, actividades o colaboraciones en las que participe, el expediente establece la mención `@mel.hr` y la etiqueta nativa cuando proceda; verificar el perfil y autorización antes de usarla.
@@ -47,7 +47,7 @@
 1. Proponer concepto y copy.
 2. Seleccionar fotografía autorizada.
 3. Preparar prompt de edición que preserve identidad.
-4. Melisa revisa y aprueba su imagen/uso.
+4. Melissa revisa y aprueba su imagen/uso.
 5. Usuario aprueba campaña y copy.
 6. Publicar únicamente en canal y periodo autorizados.
 7. Registrar enlaces y evidencias.
