@@ -55,3 +55,8 @@ El usuario confirma que Melissa es mayor de 18 años y que existe consentimiento
 - No inventar textos, hashtags, teléfonos o URLs dentro de la imagen.
 - No publicar una fotografía solo porque esté almacenada en el repositorio.
 - Mantener los originales sin modificación y guardar derivados en `fotos-editadas/` con nombres descriptivos y versión.
+
+
+## Expediente integral de colaboración
+
+La referencia operativa consolidada está en [COLABORACION-MELISSA-HERNANDEZ-REYES.md](https://github.com/I1437731100/PortelaDigitalSolutions/blob/main/core/marketing/COLABORACION-MELISSA-HERNANDEZ-REYES.md). Consultarla antes de preparar biografías, campañas, publicaciones, créditos o nuevos usos de fotografías. La dirección Dark Violet Luxury es la línea principal más reciente; la validación final de Melissa sigue pendiente. La autorización de imagen debe comprobarse por pieza, marca, canal, duración, edición y tipo de uso.
